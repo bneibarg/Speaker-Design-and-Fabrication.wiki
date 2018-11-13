@@ -7,6 +7,7 @@
 ### Create another square that will be the side. You must then create a sketch on this square and make finger joints along the sides. Make sure to set another parameter for the length of your finger joints. Once the finger joints are made, choose to extrude half the finger joints with the square. After this is done, use the combine function to create finger joints on the first piece and combine them to fit together.
 ## Step 3
 ![s3](https://raw.githubusercontent.com/bneibarg/Speaker-Design-and-Fabrication/master/speaker3.png)
+### After these two sides are combined, you will want to copy the second part by right clicking and copying the component. You will then want paste the component as a new component in the main object. After this is pasted, you will want to pull it back to the length of your square and combine it with the other side.
 ## Step 4
 ![s4](https://raw.githubusercontent.com/bneibarg/Speaker-Design-and-Fabrication/master/speaker4.png)
 ## Step 5
