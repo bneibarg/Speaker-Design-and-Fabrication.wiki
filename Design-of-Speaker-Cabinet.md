@@ -13,5 +13,6 @@
 ### To create the top, you must first start a sketch on the top of one of the sides. Then you must project this sketch over the other 3 sides. Once this is done, you need to create finger joints on all 4 sides of the top. You must then extrude this to the negative thickness of the material. After this combine the top with the other sides. Then copy and paste the top and pull the pasted component to the bottom and combine that similar to what was done on the sides. You now have a completed finger jointed box.
 ## Step 5
 ![s5](https://raw.githubusercontent.com/bneibarg/Speaker-Design-and-Fabrication/master/speaker5.png)
+### To create the front circle that the speaker will go into to and its respective screw holes, we must first create a sketch on the front face of the component. Once we are in sketch mode, we need to create dead center construction lines horizontally and vertically so we have a dead center on the front face.
 ## Speaker Cabinet
 ![s6](https://raw.githubusercontent.com/bneibarg/Speaker-Design-and-Fabrication/master/speaker6.png)
