@@ -10,6 +10,7 @@
 ### After these two sides are combined, you will want to copy the second part by right clicking and copying the component. You will then want paste the component as a new component in the main object. After this is pasted, you will want to pull it back to the length of your square and combine it with the other side.
 ## Step 4
 ![s4](https://raw.githubusercontent.com/bneibarg/Speaker-Design-and-Fabrication/master/speaker4.png)
+
 ## Step 5
 ![s5](https://raw.githubusercontent.com/bneibarg/Speaker-Design-and-Fabrication/master/speaker5.png)
 ## Speaker Cabinet
