@@ -1,0 +1,1 @@
+# This is where I will document assembling the physical components of my speaker.
